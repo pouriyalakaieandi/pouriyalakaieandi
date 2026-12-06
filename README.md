@@ -22,9 +22,9 @@ Plain-C# game rules, SOLID, design patterns, event-driven design · Luna Playabl
 
 ## Open source
 
-- [Unity-Modular-Interaction-System](https://github.com/EQiDO/Unity-Modular-Interaction-System): extensible interaction system with state-driven objects and event-based architecture
-- [EQiDO.github.io](https://github.com/EQiDO/EQiDO.github.io): my portfolio source
+- [Unity-Modular-Interaction-System](https://github.com/pouriyalakaieandi/Unity-Modular-Interaction-System): extensible interaction system with state-driven objects and event-based architecture
+- [EQiDO.github.io](https://github.com/pouriyalakaieandi/EQiDO.github.io): my portfolio source
 
 ## Find me
 
-[Portfolio](https://eqido.github.io) · [LinkedIn](https://www.linkedin.com/in/pouriya-lakaie-andi) · [itch.io](https://eqido.itch.io)
+[Portfolio](https://pouriyalakaieandi.github.io) · [LinkedIn](https://www.linkedin.com/in/pouriya-lakaie-andi) · [itch.io](https://eqido.itch.io)
